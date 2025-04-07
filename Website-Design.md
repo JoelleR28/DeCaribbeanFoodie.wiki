@@ -16,7 +16,7 @@ The ‘DeCaribbeanFoodie’ domain was chosen to express the focus on regional i
 * Logged in users who can browse site 
 * View pages, profile features unrestricted 
 * Able to view recipe blog and comment on blog posts
-* Able to save recipes, access to saved recipes post type
+* Able to save recipes, access to saved recipes post type and then edit this personal copy
 * Able to create Meal Plans
 * Able to take part in challenges
 * Restricted access to editing recipes, challenges and wordpress features such as editing/viewing roles and settings
