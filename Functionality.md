@@ -31,6 +31,14 @@
 * Challenges
 * Meal Plan: A private post type for the Meal Plan instance for each logged in user
 
+## Plugins
+* ### Meal planner/calorie tracker: 
+Allows a logged in user to select from existing recipes and add them to a meal plan. The meal plan displays the calories per serving for a recipe and the total calories in the meal plan.
+* ### RecipeBuddy: 
+Edit, delete and add new saved recipes to a collection, and search for recipe suggestions based on an ingredient inputted by the user. Allow users to like a recipe and then it tracks the like count, displaying it on a post.
+* ### FoodieFaceOff: 
+Daily challenges plugin 
+
 ## Queries
 * ### Recipe Buddy:
 Queries an array containing the recipe post id and the user id to ascertain whether the user saved a recipe or not. If the recipe id is not present, it creates a new post of type saved recipe associated with the user and can only be accessed by the user. If the post is already saved, the user now has the option to instead remove the post from saved recipes.
