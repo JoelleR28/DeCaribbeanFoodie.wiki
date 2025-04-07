@@ -11,3 +11,23 @@ The ‘DeCaribbeanFoodie’ domain was chosen to express the focus on regional i
 * Able to view recipe blog and comment on blog posts
 * Prompted to login/signup when attempting to access blocked user content
 * Unable to save recipes
+
+### Subscriber (customised)
+* Logged in users who can browse site 
+* View pages, profile features unrestricted 
+* Able to view recipe blog and comment on blog posts
+* Able to save recipes, access to saved recipes post type
+* Able to create Meal Plans
+* Able to take part in challenges
+* Restricted access to editing recipes, challenges and wordpress features such as editing/viewing roles and settings
+### Recipe Author (customised)
+* Access to recipes post type  (create/edit)
+* Unable to access challenges and saved recipes in dashboard (restricted access)
+### Event Master (customised)
+* Create challenges, access to challenges post type
+### Admin
+* Able to approve user comments
+* Able to manage user roles
+* Able to delete recipes/users
+* Able to delete challenges
+
