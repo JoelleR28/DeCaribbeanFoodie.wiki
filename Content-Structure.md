@@ -23,7 +23,7 @@
 - **How to Guides/Videos**
   - Guides and videos posted for recipes
 
-
+## Page Templates
 
 | Page Name              | Description                                                                 |
 |------------------------|-----------------------------------------------------------------------------|
