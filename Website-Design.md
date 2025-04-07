@@ -32,9 +32,9 @@ The ‘DeCaribbeanFoodie’ domain was chosen to express the focus on regional i
 * Able to delete challenges
 
 ### Post types
-Recipe: A public post type, viewed by all users whether logged in or not but only edited by recipe author role
-Saved Recipe: A private post type based off of the original recipe post type information, for each logged in user
-Challenges
-Meal Plan: A private post type for the Meal Plan instance for each logged in user
+* Recipe: A public post type, viewed by all users whether logged in or not but only edited by recipe author role
+* Saved Recipe: A private post type based off of the original recipe post type information, for each logged in user
+* Challenges
+* Meal Plan: A private post type for the Meal Plan instance for each logged in user
 
 
