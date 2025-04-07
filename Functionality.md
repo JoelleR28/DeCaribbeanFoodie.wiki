@@ -31,4 +31,9 @@
 * Challenges
 * Meal Plan: A private post type for the Meal Plan instance for each logged in user
 
+## Queries
+* ### Recipe Buddy:
+Queries an array containing the recipe post id and the user id to ascertain whether the user saved a recipe or not. If the recipe id is not present, it creates a new post of type saved recipe associated with the user and can only be accessed by the user. If the post is already saved, the user now has the option to instead remove the post from saved recipes.
+* ### Meal planner: 
+Queries the existing meal plan post type for the user to display the ‘container’ or create one if it does not exist. The meal planner plugin queries existing recipes to display for selection in the modal when a slot is clicked.
 
