@@ -1,0 +1,24 @@
+# Site Map
+
+- **Home**
+  - Login/Sign Up
+  - Landing Page
+- **About Us**
+  - Goals
+  - Privacy Policy
+- **Community**
+  - Leaderboard
+  - Challenges
+- **Profile**
+  - Meal Planner
+  - Saved Recipes
+- **Recipe Blog**
+  - Lists recipe blog posts and reviews published by users
+  - Filters/tags based on user’s dietary needs, food categories, authors, or date published
+  - How to Guides/videos posted for the recipe
+  - Users can create posts/reviews on a recipe
+  - Food trends
+  - Food news
+  - Food pairing/substitution suggestions
+- **How to Guides/Videos**
+  - Guides and videos posted for recipes
