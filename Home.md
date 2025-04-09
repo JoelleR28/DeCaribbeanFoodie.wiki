@@ -4,6 +4,7 @@ Note: After registering check email Spam folder for the link to login successful
 Alternatively, test account credentials as follows:
 User: 'Subscriber' Pass: 'SubscriberTestfoodie'
 User: 'RecipeAuthor': Pass: 'RecipeAuthorTestfoodie'
+User: 'ChallengeModerator' Pass: 'ChallengeModfoodie'
 
 ## Interactive Features 
 * ###  Meal planner: 
