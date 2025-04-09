@@ -1,5 +1,10 @@
 # Welcome to the DeCaribbeanFoodie wiki!
 
+Note: After registering check email Spam folder for the link to login successfully.
+Alternatively, test account credentials as follows:
+User: 'Subscriber' Pass: 'SubscriberTestfoodie'
+User: 'RecipeAuthor': Pass: 'RecipeAuthorTestfoodie'
+
 ## Interactive Features 
 * ###  Meal planner: 
 On the Profile page, users can select recipes for a meal plan on their Profile page. Calorie and serving information for added recipes is displayed based on their selections.
